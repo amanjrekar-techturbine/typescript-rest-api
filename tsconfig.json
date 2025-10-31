@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "module": "esnext",
+        "moduleResolution": "node",
+        "outDir": "./dist",
+        // "sourceMap": true,
+        "noImplicitAny": true,
+        // "typeRoots": ["./node_modules/@types", "./types"]
+    },
+    "include": [
+        "src/**/*"
+    ]
+}
